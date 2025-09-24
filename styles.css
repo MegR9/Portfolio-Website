@@ -1,4 +1,18 @@
+body{
+    color:darkgray;
+    height: 100%;
+}
+
 h1{
-    color: black;
+    color:dodgerblue;
     
+}
+h2{
+    color:darkgray;
+}
+h3{
+    color:darkgray;
+}
+h4{
+    color:darkgray;
 }
