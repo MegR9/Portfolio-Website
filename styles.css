@@ -1,0 +1,39 @@
+h1{
+    padding: 2px;
+    color: red;
+    
+}
+
+h2{
+    color: darkblue
+}
+
+body{
+    background-color: lightgray;
+    
+}
+
+button{
+    background-color: lightblue;
+    border-color: rgb(137, 182, 197);
+    color: darkblue;
+    transition: 0.2s;
+    
+}
+
+button:hover{
+    background-color: darkblue;
+    border-color: white;
+    color: white;
+    transform: scale(1.3);
+    transition: 0.2s;
+
+}
+
+
+
+col{
+    color:white;
+    border: 2px;
+}
+
