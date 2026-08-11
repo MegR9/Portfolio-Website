@@ -15,9 +15,12 @@ body{
 
 button{
     background-color: lightblue;
-    border-color: rgb(137, 182, 197);
+    border-color: rgb(79, 133, 151);
     color: darkblue;
     transition: 0.2s;
+    stroke-linejoin: round;
+    border-radius: 8px;
+    
     
 }
 
