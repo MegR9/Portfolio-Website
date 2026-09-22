@@ -24,6 +24,16 @@ button{
     
 }
 
+.nav {
+    grid-area: nav;
+}
+
+.nav ul{
+    list-style-type: none;
+    margin: 0;
+    padding: 0;
+}
+
 button:hover{
     background-color: darkblue;
     border-color: white;
@@ -33,7 +43,6 @@ button:hover{
     cursor: pointer;
 
 }
-
 
 
 col{

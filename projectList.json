@@ -1,14 +1,18 @@
 [
     {
+        "type":"",
         "title":"", 
         "icon":"",
         "description":"", 
-        "link":"Not available for public access"
+        "link":"Not available for public access", 
+        "video":"N/A"
     }, 
     {
+        "type":"",
         "title":"", 
         "icon":"",
         "description":"", 
-        "link":""
+        "link":"", 
+        "video":""
     }
 ]
