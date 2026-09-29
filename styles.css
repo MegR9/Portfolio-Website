@@ -1,6 +1,11 @@
+:root{
+    --main: red;
+    --accent: blue;
+}
+
 h1{
     padding: 2px;
-    color: red;
+    color: var(--main);
     
 }
 
