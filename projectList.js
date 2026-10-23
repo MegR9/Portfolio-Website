@@ -1,4 +1,11 @@
-[
+class project {
+    constructor(){
+
+    }
+}
+
+
+const projects = [
     {
         "type":"",
         "title":"", 
@@ -15,4 +22,4 @@
         "link":"", 
         "video":""
     }
-]
+];

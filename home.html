@@ -1,5 +1,7 @@
 <html>
     <link rel="stylesheet" type="text/css" href="styles.css">
+    <script src="certList.js"></script>
+    <script src="projectList.js"></script>
     <head>
         <title>
             Webpage!!
@@ -13,10 +15,30 @@
     </head>
 
     <script>
-        
+        class main{
+            constructor(){
+                //this.certification1 = document.getElementById("cert1");
+                //this.certification2 = document.getElementById("cert2");
+                this.certifications = [document.getElementById("cert1"), document.getElementById("cert2"), document.getElementById("cert3"), document.getElementById("cert4")];
+
+                this.getCertList();
+            }
+
+            async getCertList(){
+                console.log("method called");
+
+                //this.certList = JSON.parse("certList.json");
+                
+                console.log(certs);
+                console.log(certs[0].title);
+                this.certifications[0].onclick = () => window.location.href = certs[0].link;
+                this.certifications[1].onclick = () => window.location.href = certs[1].link;
+            }
+        }
     </script>
 
     <body>
+        <center>
         <button onclick="" onpointerover="console.log('this worked??IT DID WORK')">Hiiiiiiiiiiiii</button>
         <h2>
             body.......
@@ -24,6 +46,17 @@
         <col>
             hi?
         </col>
+
+        <button id="cert1">View Certification</button>
+        <button id="cert2">View Certification</button><br>
+
+        <button id="cert3">View Certification</button>
+        <button id="cert4">View Certification</button><br>
+
+        <script>
+            var m = new main();
+        </script>
+        </center>
         
     </body>
 </html>
