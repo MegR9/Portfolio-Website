@@ -9,8 +9,8 @@ class certification {
 }
 //Date = YYYY-MM-DD
 const certs = [
-    new certification("Microsoft UX Design Professional Certificate", "Microsoft", "", "2026-09-08", "https://coursera.org/share/6076fea6501102dcb16d979586046229"),
-    new certification("Unity Certified User: Programmer", "Unity Technologies", "", "2026-07-29", "https://www.credly.com/badges/61b71222-d81f-4109-a532-ea8e9a350f26/public_url")
+    new certification("Microsoft UX Design Professional Certificate", "Microsoft", "microsoft-ux-design-professional-certificate.png", "2026-09-08", "https://coursera.org/share/6076fea6501102dcb16d979586046229"),
+    new certification("Unity Certified User: Programmer", "Unity Technologies", "unity-certified-user-programmer.png", "2026-07-29", "https://www.credly.com/badges/61b71222-d81f-4109-a532-ea8e9a350f26/public_url")
 ];
 
 /*const certs = [

@@ -9,53 +9,142 @@
             <!--For mobile adjustments-->
             <meta charset="UTF-8">
             <meta name="viewport" content="width=device-width, initial-scale=1.0">
-        <h1>
-            hi?
-        </h1>
+
     </head>
 
     <script>
         class main{
             constructor(){
-                //this.certification1 = document.getElementById("cert1");
-                //this.certification2 = document.getElementById("cert2");
-                this.certifications = [document.getElementById("cert1"), document.getElementById("cert2"), document.getElementById("cert3"), document.getElementById("cert4")];
+
+                this.certificationLinks = [document.getElementById("cert1"), document.getElementById("cert2"), document.getElementById("cert3"), document.getElementById("cert4")];
+                this.certificationBlocks = [document.getElementById("certBlock1"), document.getElementById("certBlock2"), document.getElementById("certBlock3"), document.getElementById("certBlock4")];
+                this.certificationImg = [document.getElementById("cert1Img"),document.getElementById("cert2Img"),document.getElementById("cert3Img"),document.getElementById("cert4Img")];
+                this.aboutDescript = document.getElementById("aboutMeDescript");
+                this.projectBlocks = [document.getElementById("projectBlock1"),document.getElementById("projectBlock2"),document.getElementById("projectBlock3"),document.getElementById("projectBlock4")];
+                this.projectImg = [document.getElementById("proj1Img"),document.getElementById("proj2Img"),document.getElementById("proj3Img"),document.getElementById("proj4Img")];
 
                 this.getCertList();
+                this.getProjList();
+
+                //hide all empty certification blocks
+                while(certs.length < this.certificationBlocks.length){
+                    console.log("Not enough certifications to fill, hiding and removing certBlocks");
+                    this.certificationBlocks[this.certificationBlocks.length-1].style = "display: none";
+                    this.certificationBlocks.pop();
+                }
+                while(projects.length < this.projectBlocks.length){
+                    console.log("Not enough projects to fill, hiding and removing projectBlocks");
+                    this.projectBlocks[this.projectBlocks.length-1].style = "display: none";
+                    this.projectBlocks.pop();
+                }
+
+                this.aboutDescript.innerHTML = "Testtttttttt";
             }
 
-            async getCertList(){
+            getCertList(){
                 console.log("method called");
-
-                //this.certList = JSON.parse("certList.json");
                 
                 console.log(certs);
                 console.log(certs[0].title);
-                this.certifications[0].onclick = () => window.location.href = certs[0].link;
-                this.certifications[1].onclick = () => window.location.href = certs[1].link;
+
+                console.log(certs[0].issueDate.toDateString());
+                while(certs.length > 4){
+                    console.log("More than 4 certifications");
+                    certs.pop();
+                }
+                console.log(certs.length);
+                for(let i = 0 ; i < certs.length; i++){
+                    this.certificationLinks[i].onclick = () => window.location.href = certs[i].link;
+                    this.certificationImg[i].src = "sourceImages/" + certs[i].thumbnailPic;
+                }
+            }
+
+            getProjList(){
+                console.log(projects);
+                while(projects.length>4){
+                    projects.pop();
+                }
+                for(let i = 0; i <projects.length;i++){
+                    console.log("");
+                    this.projectImg[i].src = "sourceImages/" + projects[i].icon;
+                }
             }
         }
     </script>
 
     <body>
         <center>
-        <button onclick="" onpointerover="console.log('this worked??IT DID WORK')">Hiiiiiiiiiiiii</button>
-        <h2>
-            body.......
-        </h2>
-        <col>
-            hi?
-        </col>
+        
+        <div>
+            <h2 id="aboutMeTitle">
+                About Me
+            </h2>
+            <h3 id="aboutMeDescript">
+            </h3>
+        </div>
+        <div>
+            <h2>Resume</h2><br>
+            <a href="resume.pdf" download="Resume">Download Resume</a>
+        </div><br>
 
-        <button id="cert1">View Certification</button>
-        <button id="cert2">View Certification</button><br>
+        <div class="projectBlock" id="projectBlock1">
+            <h3 id="proj1Title"></h3><br>
+            <img id="proj1Img" src=""><br>
+            <h4 id="proj1Descript"></h4>
+            <button id="proj1">View Project</button>
+        </div>
+        <div class="projectBlock" id="projectBlock2">
+            <h3 id="proj2Title"></h3>
+            <img id="proj2Img" src=""><br>
+            <h4 id="proj2Descript"></h4>
+            <button id="proj2">View Project</button>
+        </div>
+        <div class="projectBlock" id="projectBlock3">
+            <h3 id="proj3Title"></h3><br>
+            <img id="proj3Img" src=""><br>
+            <h4 id="proj3Descript"></h4>
+            <button id="proj3">View Project</button>
+        </div>
+        <div class="projectBlock" id="projectBlock4">
+            <h3 id="proj4Title"></h3><br>
+            <img id="proj4Img" src=""><br>
+            <h4 id="proj4Descript"></h4>
+            <button id="proj4">View Project</button>
+        </div>
 
-        <button id="cert3">View Certification</button>
-        <button id="cert4">View Certification</button><br>
+        <div class="certBlock" id="certBlock1">
+            <img id="cert1Img" class="certBlockimg" src="sourceImages/unity-certified-user-programmer.png"><br>
+            <br>
+            <button id="cert1">View Certification</button>
 
+        </div>
+        <div class="certBlock" id="certBlock2">
+            <img id="cert2Img" class="certBlockimg" src="sourceImages/unity-certified-user-programmer.png"><br>
+            <br>
+            <button id="cert2">View Certification</button>
+
+        </div>
+        <br><br>
+        <div class="certBlock" id="certBlock3">
+            <img id="cert3Img" class="certBlockimg" src="sourceImages/unity-certified-user-programmer.png"><br>
+            <br>
+            <button id="cert3">View Certification</button>
+
+        </div>
+        <div class="certBlock" id="certBlock4">
+            <img id="cert4Img" class="certBlockimg" src="sourceImages/unity-certified-user-programmer.png"><br>
+            <br>
+            <button id="cert4">View Certification</button>
+
+        </div><br>
+        <div>
+            <h2>Contact Me</h2><br>
+            
+        </div>
         <script>
             var m = new main();
         </script>
+
         </center>
         
     </body>

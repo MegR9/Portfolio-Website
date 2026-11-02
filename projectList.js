@@ -1,25 +1,18 @@
 class project {
-    constructor(){
+    constructor(name, pic, descript, link, tools){
+        this.title = name;
 
+        this.icon = pic;
+
+        this.description = descript;
+
+        this.link = link;
+
+        this.tools = tools;
     }
 }
 
-
 const projects = [
-    {
-        "type":"",
-        "title":"", 
-        "icon":"",
-        "description":"", 
-        "link":"Not available for public access", 
-        "video":"N/A"
-    }, 
-    {
-        "type":"",
-        "title":"", 
-        "icon":"",
-        "description":"", 
-        "link":"", 
-        "video":""
-    }
+    new project("", "", "", "", ""), 
+    new project("", "", "", "", "")
 ];
