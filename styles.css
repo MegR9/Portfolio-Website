@@ -2,6 +2,10 @@
     --main: red;
     --accent: blue;
 }
+html{
+    scroll-behavior: smooth;
+    
+}
 
 h1{
     padding: 2px;
@@ -27,7 +31,18 @@ button{
     border-radius: 8px;
 
 }
-
+nav{
+    position: sticky;
+    top:0;
+    z-index: 1000;
+}
+ul{
+    position: sticky;
+    list-style-type: none;
+    top:0;
+    z-index: 1000;
+    background-color: gray;
+}
 
 button:hover{
     background-color: darkblue;
@@ -53,7 +68,6 @@ div.certBlock {
     border-radius: 16px;
     height: fit-content;
     width: 45%;
-    
     font-family: serif;
     display: inline-block;
     padding-bottom: 6px;
@@ -71,6 +85,8 @@ div.projectBlock{
     display: inline-block;
     padding-bottom: 6px;
     padding-top: 6px;
+    margin-right: auto;
+    
 }
 
 .certBlockimg{
@@ -78,4 +94,12 @@ div.projectBlock{
     height: 90%;
     stroke-linejoin: round;
     border-radius: 2px;
+}
+
+.projectImg{
+    width: 60%;
+    height: 90%;
+    stroke-linejoin: round;
+    border-radius: 2px;
+    
 }
