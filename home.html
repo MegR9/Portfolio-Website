@@ -19,7 +19,11 @@
                 this.certificationLinks = [document.getElementById("cert1"), document.getElementById("cert2"), document.getElementById("cert3"), document.getElementById("cert4")];
                 this.certificationBlocks = [document.getElementById("certBlock1"), document.getElementById("certBlock2"), document.getElementById("certBlock3"), document.getElementById("certBlock4")];
                 this.certificationImg = [document.getElementById("cert1Img"),document.getElementById("cert2Img"),document.getElementById("cert3Img"),document.getElementById("cert4Img")];
+                this.certificationTitles = [document.getElementById("cert1Title"),document.getElementById("cert2Title"),document.getElementById("cert3Title"),document.getElementById("cert4Title")];
+                this.certificationDates = [document.getElementById("cert1Date"),document.getElementById("cert2Date"), document.getElementById("cert3Date"), document.getElementById("cert4Date")];
+                this.certificationIssuers = [document.getElementById("cert1Company"),document.getElementById("cert2Company"),document.getElementById("cert3Company"),document.getElementById("cert4Company")];
                 this.aboutDescript = document.getElementById("aboutMeDescript");
+                
                 this.projectBlocks = [document.getElementById("projectBlock1"),document.getElementById("projectBlock2"),document.getElementById("projectBlock3"),document.getElementById("projectBlock4")];
                 this.projectImg = [document.getElementById("proj1Img"),document.getElementById("proj2Img"),document.getElementById("proj3Img"),document.getElementById("proj4Img")];
 
@@ -38,7 +42,10 @@
                     this.projectBlocks.pop();
                 }
 
-                this.aboutDescript.innerHTML = "Testtttttttt";
+                this.aboutDescript.innerHTML = "Hello! My name is Megan Ruiz. I've graduated with a Bachelor's in Computer Science with a concentration in Game Developement and Simulation. ";
+                this.aboutDescript.innerHTML += "During my time in college, I have experienced both software development practices and networking basics. ";
+                this.aboutDescript.innerHTML += "As I continue forward in my journey, I look forward to experiencing new aspects of game and software development and gaining more experience as a developer. ";
+            
             }
 
             getCertList(){
@@ -56,6 +63,10 @@
                 for(let i = 0 ; i < certs.length; i++){
                     this.certificationLinks[i].onclick = () => window.location.href = certs[i].link;
                     this.certificationImg[i].src = "sourceImages/" + certs[i].thumbnailPic;
+                    this.certificationTitles[i].innerHTML = certs[i].title;
+                    this.certificationDates[i].innerHTML = "Issued on: " + certs[i].issueDate;
+                    this.certificationIssuers[i].innerHTML = "Issued by: " + certs[i].organization;
+                    
                 }
             }
 
@@ -78,25 +89,29 @@
         <nav>
             <ul>
                 <li>
-                    <a href="#certBlock1">Certifications</a>
+                    <a class="navDivision" href="#aboutMeTitle">About Me</a>
+                    <a class="navDivision" href="#projectBlock1">Projects</a>
+                    <a class="navDivision" href="#certBlock1">Certifications</a>
+                    <a class="navDivision" href="#contactSection">Contact</a>
                 </li>
             </ul>
 
-            
         </nav>
         <div>
             <h2 id="aboutMeTitle">
                 About Me
             </h2>
-            <h3 id="aboutMeDescript">
-            </h3>
+            <h4 id="aboutMeDescript">
+            </h4>
         </div>
-        
+        <br><br>
+        <div class="sectionBlock"></div>
         <div>
             <h2>Resume</h2><br>
             <a href="resume.pdf" download="Resume">Download Resume</a>
-        </div><br>
-
+        </div>
+        <br><br>
+        <div class="sectionBlock"></div>
         <div class="projectBlock" id="projectBlock1">
             <h3 id="proj1Title"></h3><br>
             <img id="proj1Img" class="projectImg" src=""><br>
@@ -113,6 +128,7 @@
             <h4 id="proj2Tools"></h4>
             <button id="proj2">View Project</button>
         </div>
+
         <div class="projectBlock" id="projectBlock3">
             <h3 id="proj3Title"></h3><br>
             <img id="proj3Img" class="projectImg" src=""><br>
@@ -121,6 +137,7 @@
             <h4 id="proj3Tools"></h4>
             <button id="proj3">View Project</button>
         </div>
+
         <div class="projectBlock" id="projectBlock4">
             <h3 id="proj4Title"></h3><br>
             <img id="proj4Img" class="projectImg" src=""><br>
@@ -129,22 +146,41 @@
             <h4 id="proj4Tools"></h4>
             <button id="proj4">View Project</button>
         </div>
-
+        <br><br>
+        <div class="sectionBlock"></div>
         <div class="certBlock" id="certBlock1">
             <img id="cert1Img" class="certBlockimg" src="sourceImages/unity-certified-user-programmer.png"><br>
+            <br>
+            <h3><div id="cert1Title"></div></h3>
+            <div id="cert1Company"></div>
+            
+            <div id="cert1Date"></div>
             <br>
             <button id="cert1">View Certification</button>
 
         </div>
+
         <div class="certBlock" id="certBlock2">
             <img id="cert2Img" class="certBlockimg" src="sourceImages/unity-certified-user-programmer.png"><br>
+            <br>
+            <h3><div id="cert2Title"></div></h3>
+            <div id="cert2Company"></div>
+
+            <div id="cert2Date"></div>
             <br>
             <button id="cert2">View Certification</button>
 
         </div>
+
         <br><br>
+
         <div class="certBlock" id="certBlock3">
             <img id="cert3Img" class="certBlockimg" src="sourceImages/unity-certified-user-programmer.png"><br>
+            <br>
+            <div id="cert3Title"></div>
+            <div id="cert3Company"></div>
+
+            <div id="cert3Date"></div>
             <br>
             <button id="cert3">View Certification</button>
 
@@ -152,13 +188,36 @@
         <div class="certBlock" id="certBlock4">
             <img id="cert4Img" class="certBlockimg" src="sourceImages/unity-certified-user-programmer.png"><br>
             <br>
-            <button id="cert4">View Certification</button>
+            <h3><div id="cert4Title"></div></h3>
+            <div id="cert4Company"></div>
 
-        </div><br>
-        <div>
-            <h2>Contact Me</h2><br>
+            <div id="cert4Date"></div>
+            <br>
+            <button id="cert4">View Certification</button>
+        </div>
+        <br><br>
+        <div class="sectionBlock"></div>
+
+        <div id="contactSection">
+            <h2>Contact Me</h2>
+            <h4>
+                Email: 
+                <a> megru2004@gmail.com</a>
+                <br>
+                Phone: 
+                    <a>732-677-0916</a>
+                <br>
+                LinkedIn: 
+                    <a href="https://">Megan Ruiz</a>
+                <br>
+                GitHub: 
+                <!--<div id="Git">-->
+                    <a href="https://">MegR9</a>
+                <br>
+            </h3>
             
         </div>
+
         <script>
             var m = new main();
         </script>

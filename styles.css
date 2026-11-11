@@ -1,7 +1,9 @@
 :root{
-    --main: red;
-    --accent: blue;
+    --main: rgb(37, 43, 63);
+    --accent: rgb(77, 77, 220);
+    --third: rgb(175, 204, 225);
 }
+
 html{
     scroll-behavior: smooth;
     
@@ -14,41 +16,58 @@ h1{
 }
 
 h2{
-    color: darkblue
+    color:var(--accent);
 }
-
+h4{
+    color: var(--third);
+}
 body{
-    background-color: lightgray;
+    background-color: var(--main);
     
 }
 
 button{
     background-color: lightblue;
     border-color: rgb(79, 133, 151);
+
     color: darkblue;
+
     transition: 0.2s;
     stroke-linejoin: round;
     border-radius: 8px;
 
 }
+
 nav{
     position: sticky;
     top:0;
     z-index: 1000;
 }
+
 ul{
     position: sticky;
     list-style-type: none;
     top:0;
     z-index: 1000;
-    background-color: gray;
+    background-color: black;
+    height: fit-content;
+    
+}
+a{
+    color: var(--accent);
+}
+.navDivision{
+    background-color: black;
+    position:sticky;
+    font-size: large;
+    
 }
 
 button:hover{
     background-color: darkblue;
     border-color: white;
     color: white;
-    transform: scale(1.1);
+    transform: scale(1.05);
     transition: 0.2s;
     cursor: pointer;
 
@@ -61,8 +80,16 @@ col{
     
 }
 
+div.sectionBlock{
+    border-top: 3px solid;
+    border-color: var(--third);
+    padding-bottom: 4px;
+    padding-top: 8px;
+}
+
 div.certBlock {
-    background-color: blue;
+    background-color: var(--accent);
+
     border: 6px solid;
     border-color: black;
     border-radius: 16px;
@@ -72,10 +99,12 @@ div.certBlock {
     display: inline-block;
     padding-bottom: 6px;
     padding-top: 6px;
+    padding-inline: 2px;
+
 }
 
 div.projectBlock{
-    background-color: lightblue;
+    background-color: var(--accent);
     border: 6px solid;
     border-color: black;
     border-radius: 16px;
@@ -86,6 +115,7 @@ div.projectBlock{
     padding-bottom: 6px;
     padding-top: 6px;
     margin-right: auto;
+    padding-inline: 2px;
     
 }
 
