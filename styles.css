@@ -23,7 +23,11 @@ h4{
 }
 body{
     background-color: var(--main);
-    
+    margin: 0;
+    text-align: center;
+}
+main{
+    padding: 0 20px;
 }
 
 button{
@@ -34,7 +38,7 @@ button{
 
     transition: 0.2s;
     stroke-linejoin: round;
-    border-radius: 8px;
+    border-radius: 10px;
 
 }
 
@@ -42,24 +46,32 @@ nav{
     position: sticky;
     top:0;
     z-index: 1000;
+    background-color: black;
 }
 
 ul{
-    position: sticky;
     list-style-type: none;
-    top:0;
-    z-index: 1000;
-    background-color: black;
-    height: fit-content;
-    
+    margin: 0;
+    padding: 0;
+    width: 100%;
+
+    display: flex;
+    flex-flow: row wrap;
+    justify-content: space-evenly;
+    align-items: center;
+}
+li{
+    flex: 1 1 auto;
+    text-align: center;
+    padding: 8px;
 }
 a{
     color: var(--accent);
 }
+
 .navDivision{
     background-color: black;
-    position:sticky;
-    font-size: large;
+    font-size:larger;
     
 }
 
