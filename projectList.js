@@ -13,6 +13,6 @@ class project {
 }
 
 const projects = [
-    new project("", "", "", "", ""), 
+    new project("Druids vs Capitalists", "druidCapital.png", "A multiplayer game created by 3 developers throughout the Spring 2026 semester. This game features player versus player combat with powerups and a shop system.", "https://matthew-rigg.itch.io/druids-vs-capitalists", "Godot, C#, Blender"), 
     new project("", "", "", "", "")
 ];

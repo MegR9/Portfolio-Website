@@ -25,8 +25,11 @@
                 this.aboutDescript = document.getElementById("aboutMeDescript");
                 
                 this.projectBlocks = [document.getElementById("projectBlock1"),document.getElementById("projectBlock2"),document.getElementById("projectBlock3"),document.getElementById("projectBlock4")];
+                this.projectTitles = [document.getElementById("proj1Title"),document.getElementById("proj2Title"),document.getElementById("proj3Title"),document.getElementById("proj4Title")];
                 this.projectImg = [document.getElementById("proj1Img"),document.getElementById("proj2Img"),document.getElementById("proj3Img"),document.getElementById("proj4Img")];
-
+                this.projectDescripts = [document.getElementById("proj1Descript"),document.getElementById("proj2Descript"),document.getElementById("proj3Descript"),document.getElementById("proj4Descript")];
+                this.projectTools = [document.getElementById("proj1Tools"),document.getElementById("proj2Tools"),document.getElementById("proj3Tools"),document.getElementById("proj4Tools")];
+                this.projectLink = [document.getElementById("proj1"),document.getElementById("proj2"),document.getElementById("proj3"),document.getElementById("proj4")];
                 this.getCertList();
                 this.getProjList();
 
@@ -36,6 +39,7 @@
                     this.certificationBlocks[this.certificationBlocks.length-1].style = "display: none";
                     this.certificationBlocks.pop();
                 }
+
                 while(projects.length < this.projectBlocks.length){
                     console.log("Not enough projects to fill, hiding and removing projectBlocks");
                     this.projectBlocks[this.projectBlocks.length-1].style = "display: none";
@@ -81,7 +85,16 @@
                 }
                 for(let i = 0; i <projects.length;i++){
                     console.log("");
+                    this.projectTitles[i].innerHTML = projects[i].title;
                     this.projectImg[i].src = "sourceImages/" + projects[i].icon;
+                    this.projectDescripts[i].innerHTML = projects[i].description;
+                    this.projectTools[i].innerHTML = "Tools: " + projects[i].tools;
+                    if(projects[i].link == null || projects[i].link == ""){
+                        this.projectLink[i].innerText = "Not publically available";
+                        this.projectLink[i].disabled = true;
+                    }else{
+                        this.projectLink[i].onclick = () => window.location.href = projects[i].link;
+                    }
                 }
             }
         }
@@ -121,36 +134,32 @@
 
         <div class="projectBlock" id="projectBlock1">
             <h3 id="proj1Title"></h3><br>
-            <img id="proj1Img" class="projectImg" src=""><br>
-            <h4 id="proj1Descript"></h4>
-            <h3>Tools: </h3>
-            <h4 id="proj1Tools"></h4>
+            <img id="proj1Img" class="projectImg" src=""><br><br>
+            <div id="proj1Descript"></div><br>
+            <div id="proj1Tools"></div><br>
             <button id="proj1">View Project</button>
         </div>
         <div class="projectBlock" id="projectBlock2">
             <h3 id="proj2Title"></h3>
-            <img id="proj2Img" class="projectImg" src=""><br>
-            <h4 id="proj2Descript"></h4>
-            <h3>Tools: </h3>
-            <h4 id="proj2Tools"></h4>
+            <img id="proj2Img" class="projectImg" src=""><br><br>
+            <div id="proj2Descript"></div><br>
+            <div id="proj2Tools"></div><br>
             <button id="proj2">View Project</button>
         </div>
 
         <div class="projectBlock" id="projectBlock3">
             <h3 id="proj3Title"></h3><br>
-            <img id="proj3Img" class="projectImg" src=""><br>
-            <h4 id="proj3Descript"></h4>
-            <h3>Tools: </h3>
-            <h4 id="proj3Tools"></h4>
+            <img id="proj3Img" class="projectImg" src=""><br><br>
+            <div id="proj3Descript"></div><br>
+            <div id="proj3Tools"></div><br>
             <button id="proj3">View Project</button>
         </div>
 
         <div class="projectBlock" id="projectBlock4">
             <h3 id="proj4Title"></h3><br>
-            <img id="proj4Img" class="projectImg" src=""><br>
-            <h4 id="proj4Descript"></h4>
-            <h3>Tools: </h3>
-            <h4 id="proj4Tools"></h4>
+            <img id="proj4Img" class="projectImg" src=""><br><br>
+            <div id="proj4Descript"></div><br>
+            <div id="proj4Tools"></div><br>
             <button id="proj4">View Project</button>
         </div>
         <br><br>
