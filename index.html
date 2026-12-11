@@ -85,9 +85,13 @@
                 }
                 for(let i = 0; i <projects.length;i++){
                     this.projectTitles[i].innerHTML = projects[i].title;
-                    this.projectImg[i].src = "sourceImages/" + projects[i].icon;
                     this.projectDescripts[i].innerHTML = projects[i].description;
                     this.projectTools[i].innerHTML = "Tools: " + projects[i].tools;
+                    if(projects[i].icon != "null"){
+                        this.projectImg[i].src = "sourceImages/" + projects[i].icon;
+                    }else{
+                        this.projectImg[i].style.display = "none";
+                    }
                     if(projects[i].link == null || projects[i].link == ""){
                         this.projectLink[i].innerText = "Not publically available";
                         this.projectLink[i].disabled = true;
