@@ -106,7 +106,8 @@ div.certBlock {
     border-color: black;
     border-radius: 16px;
     height: fit-content;
-    width: 45%;
+    width: 100%;
+
     font-family: serif;
     display: inline-block;
     padding-bottom: 6px;
@@ -121,7 +122,7 @@ div.projectBlock{
     border-color: black;
     border-radius: 16px;
     height: fit-content;
-    width: 45%;
+    width: 100%;
     font-family: serif;
     display: inline-block;
     padding-bottom: 6px;
@@ -133,15 +134,62 @@ div.projectBlock{
 
 .certBlockimg{
     width: 60%;
-    height: 90%;
+    height: 60%;
     stroke-linejoin: round;
     border-radius: 2px;
 }
 
 .projectImg{
     width: 60%;
-    height: 90%;
+    height: 60%;
     stroke-linejoin: round;
     border-radius: 2px;
     
+}
+
+@media(min-width: 768px){
+    div.projectBlock{
+        background-color: var(--accent);
+        border: 6px solid;
+        border-color: black;
+        border-radius: 16px;
+        height: fit-content;
+        width: 45%;
+        font-family: serif;
+        display: inline-block;
+        padding-bottom: 6px;
+        padding-top: 6px;
+        margin-right: auto;
+        padding-inline: 2px;
+        
+    }
+        .projectImg{
+        width: 60%;
+        height: 90%;
+        stroke-linejoin: round;
+        border-radius: 2px;
+        
+    }
+    div.certBlock {
+        background-color: var(--accent);
+
+        border: 6px solid;
+        border-color: black;
+        border-radius: 16px;
+        height: fit-content;
+        width: 45%;
+
+        font-family: serif;
+        display: inline-block;
+        padding-bottom: 6px;
+        padding-top: 6px;
+        padding-inline: 2px;
+
+    }
+    .certBlockimg{
+        width: 60%;
+        height: 90%;
+        stroke-linejoin: round;
+        border-radius: 2px;
+    }
 }
