@@ -132,22 +132,24 @@ div.projectBlock{
     
 }
 
-.certBlockimg{
+div.certBlock img{
     width: 60%;
-    height: 50%;
+    height: auto;
     stroke-linejoin: round;
-    border-radius: 2px;
+    border-radius: 12px;
 }
 
-.projectImg{
-    width: 60%;
-    height: 40%;
+
+div.projectBlock img{
+    width: 70%;
+    height: auto;
     stroke-linejoin: round;
-    border-radius: 2px;
-    
+    border-radius: 12px;
+
+
 }
 
-@media(min-width: 768px){
+@media(min-width: 550px){
     div.projectBlock{
         background-color: var(--accent);
         border: 6px solid;
@@ -163,13 +165,7 @@ div.projectBlock{
         padding-inline: 2px;
         
     }
-        .projectImg{
-        width: 60%;
-        height: 90%;
-        stroke-linejoin: round;
-        border-radius: 2px;
-        
-    }
+
     div.certBlock {
         background-color: var(--accent);
 
@@ -186,10 +182,5 @@ div.projectBlock{
         padding-inline: 2px;
 
     }
-    .certBlockimg{
-        width: 60%;
-        height: 90%;
-        stroke-linejoin: round;
-        border-radius: 2px;
-    }
+
 }
