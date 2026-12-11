@@ -134,14 +134,14 @@ div.projectBlock{
 
 .certBlockimg{
     width: 60%;
-    height: 60%;
+    height: 50%;
     stroke-linejoin: round;
     border-radius: 2px;
 }
 
 .projectImg{
     width: 60%;
-    height: 60%;
+    height: 50%;
     stroke-linejoin: round;
     border-radius: 2px;
     
